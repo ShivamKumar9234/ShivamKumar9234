@@ -1,6 +1,6 @@
 <h1 align="center">Hi there, I'm Shivam Kumar! 👋</h1>
 
-<h3 align="center">A 2nd-Year CSE Undergrad | Web Developer | Data Analytics & Data Science Enthusiast</h3>
+<h3 align="center">A 2nd-Year CSE Undergrad | Data Analytics & Data Science Enthusiast</h3>
 
 <br/>
 

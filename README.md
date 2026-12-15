@@ -7,14 +7,13 @@
 ### 👨‍💻 About Me
 
 - 🎓 I'm currently in my **2nd year of Computer Science & Engineering**, deeply passionate about building scalable tech.
-- 🌐 Focused on **Web Development**; actively building interactive and modern user interfaces using HTML, CSS, and JavaScript.
 - 📊 Constantly exploring the fascinating world of **Data Analytics (DA)** and **Data Science (DS)**.
 - 🌟 Active in open-source! Proud contributor to **GSSoC 2026**.
 - ⚡ **Beyond Coding:** When I'm not at my desk, I love Exploring the places of the World, seeking sports like Cricket and Badminton.
 
 ### 🛠️ Tech Stack & Focus Areas
-- **Languages & Core:** HTML5, CSS3, JavaScript (ES6+)
-- **Frameworks/Libraries:** React.js, Tailwind CSS
+- **Languages & Core:** Python, SQL, C++
+- **Libraries:** Pandas, Numpy, Matplotlib
 - **Interests:** Data Analytics, Data Science, Open Source
 
 ### 📫 Let's Connect!
